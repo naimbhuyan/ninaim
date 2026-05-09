@@ -1,0 +1,325 @@
+/*----------------nav sakson-------------*/
+@media screen and (max-width:1000px) {
+    
+    .nav-item{
+        display: none;
+    }
+    
+    .d-m-i{
+        width: 10%;
+        position: absolute;
+        right: 10%;
+    }
+    
+    .r-icon{
+        width: 10%;
+        float: right;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    
+    .logo img{
+        width: 160px;
+        margin-left: 100px;
+    }
+
+}
+/*----------------nav sakson-------------*/
+
+@media screen and (max-width:900px){
+.manu{
+    height: auto;
+    display:block;
+}
+.img-c{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+ }
+}
+
+
+
+@media screen and (max-width:1025px){
+    .colam-1, .colam-2, .skill-col-4{
+       width: 100%;
+    }
+
+    .manu, .about, .service, .skill, .contact{
+        height: auto;
+    }
+
+    .manu h1{
+        font-size: 50px;
+    }
+
+    .manu .text-3{
+        font-size: 28px;
+    }
+
+    .manu .colam-1{
+        padding-left: 40px;
+    }
+    .colam-2{
+        width:100%;
+        padding:10px 30px;
+        margin: 0px;
+        text-align: center;
+       
+    }
+
+}
+
+@media screen and (max-width:470px){
+    html{
+        font-size: 65%;
+    }
+    .h-img-s span{
+        animation: none;
+    }
+    .home-img{
+        width: 300px;
+        height: 300px;
+        float: left;
+        margin-right: 15px;
+    }
+     
+    .h-img-s::after{
+        width: 300px;
+        height: 300px;
+    }
+    .imge{
+        width: 300px;
+        height: 300px;
+    }
+    
+    .imge img{
+        width: 500px;
+    }    
+    .h-img-s{
+        margin-top: 0px;
+    }
+
+    .h-img-s{
+       margin-top: 0px;
+    }
+}
+
+
+@media screen and (max-width:360px){
+    html{
+        font-size: 55%;
+    }
+    .manu h1{
+        font-size: 40px;
+    }
+
+    .manu .text-3{
+        font-size: 20px;
+    }
+    .img-c{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+     }
+
+     .home-img{
+        width: 300px;
+        height: 300px;
+        float: left;
+        margin-right: 15px;
+    }
+     
+    .h-img-s::after{
+        width: 300px;
+        height: 300px;
+    }
+    .imge{
+        width: 300px;
+        height: 300px;
+    }
+    
+    .imge img{
+        width: 500px;
+    }    
+    .h-img-s{
+        margin-top: 0px;
+    }
+
+    .h-img-s{
+       margin-top: 0px;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+@media screen and (max-width:768px){
+
+/*----------------manu sakson-------------*/
+
+     .logo{
+    width: 20%;
+    height: 80px;
+    float: left;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  } 
+
+
+    .manu{
+        height: auto;
+        display:block;
+       
+    }
+
+    .colam-1{
+        width: 100%;
+        padding: 20px;
+        padding-top: 100px;
+    }
+
+    .text-1{
+        margin: 10px 0 0 0;
+        font-size: 22px;
+    }
+    
+    .text-2{
+        margin: 20px 0 0 0;
+        font-size: 45px;
+    }
+    
+    .text-3{
+        font-size: 26px;
+        margin: 10px 0 0 0;
+    }
+
+     .img-c{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+     }
+
+    .h-img-s{
+        margin-top: 0px;
+    }
+
+    .h-img-s span{
+        animation: none;
+    }
+
+/*----------------manu sakson-------------*/
+
+/*--------------about sakson-------------*/
+.about{
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.colam-2{
+    width:100%;
+    padding:10px 30px;
+    margin: 0px;
+    text-align: center;
+   
+}
+    
+.h-img-s{
+    margin-top: 0px;
+}
+
+.colam-2 img{
+    width: 200px;
+    margin-left:0px;
+}
+
+.r-h{
+    display: none;
+}
+
+.r-s{
+    display: inline-block;
+}
+
+
+/*--------------about sakson-------------*/
+
+/*--------------service sakson-------------*/
+.service{
+    width: 100%;
+    height: auto;
+    background: #1f242d;
+}
+
+
+
+/*--------------service sakson-------------*/
+
+/*--------------skills sakson-------------*/
+.skill{
+    height: auto;
+}
+
+.skill-col-4{
+    width: 100%;
+    height: auto;
+    float: left;
+    padding: 50px;
+    box-sizing: border-box;
+}
+
+.skill-col-4 h3{
+    margin-left: 0px;
+    margin-top: 0px;
+    text-align: center;
+}
+
+.skill-col-4 p{
+    margin-left: 0px;
+    text-align: center;
+}
+
+.s-imr{
+    text-align: center;
+}
+.skill-col-4 button{
+    margin-left: 0px;
+}
+
+/*--------------skills sakson-------------*/
+
+
+
+/*--------------form sakson-------------*/
+.contact form .i-box input{
+    width: 100%;
+}
+
+.contact{
+    height: auto;
+}
+
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
